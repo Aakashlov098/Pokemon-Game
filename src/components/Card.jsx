@@ -21,14 +21,14 @@ const Card = () => {
     getPokemon();
   },[score,chances])
 
-  if(score ===1000){
+  if(score === 1000){
   return(
      <div className="border border-gray-300 rounded-md p-4 flex items-center justify-center">
      <h1 className="text-center text-red-500 font-bold text-4xl animate-bounce">You Won The Game🥇</h1>
      </div>
   ) 
 }
-  if(chances ===0){
+  if(chances === 0){
   return(
 
      <div className="border border-gray-300 rounded-md p-4 flex flex-col items-center justify-center">

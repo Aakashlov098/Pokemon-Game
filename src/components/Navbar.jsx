@@ -4,10 +4,11 @@ import PokeContext from './context/PokeContext'
 const Navbar = () => {
   const {dispatch} = useContext(PokeContext)
   
-  const [newlevel,setLevel] = useState("")
+  
   const handleVisibility = (e)=>{
-    const newlevel = e.target.value
-    setLevel(newlevel)
+    const newlevel = Number(e.target.value)
+  console.log("Dispatched level:", newlevel);
+
     dispatch({
     type : "VISIBILITY_LEVEL",
     payload : newlevel

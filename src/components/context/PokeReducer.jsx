@@ -39,7 +39,7 @@ const PokeReducer = (state,action) =>{
                 }
                 
         default:
-            
+            return state
     }
 
 }
