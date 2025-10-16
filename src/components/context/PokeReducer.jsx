@@ -20,7 +20,7 @@ const PokeReducer = (state,action) =>{
             case "TOGGLE_VISIBILITY" :
                 return{
                     ...state,
-                    visibility : state.visibility ? false : true
+                    visibility : !state.visibility ? true : false
                 }
             case "WIN_COUNT" :
                 return{

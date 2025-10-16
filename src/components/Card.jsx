@@ -1,9 +1,9 @@
 import React, { useContext, useEffect } from 'react'
 import PokeContext from './context/PokeContext'
 import { fetchPokemon } from './context/PokeService'
-import loadingpoke from '../assets/loading-animation.gif'
+
 const Card = () => {
-  const {pokemon,dispatch,visibility,score,chances,wincount,loosecount,visibilityLevel} = useContext(PokeContext)
+  const {pokemon,dispatch,visibility,score,chances,visibilityLevel} = useContext(PokeContext)
   const getPokemon = async()=>{
    const data =  await fetchPokemon();  
    setTimeout(()=>{
